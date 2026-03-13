@@ -95,24 +95,15 @@ Machine Learning • Deep Learning • LLMs • RAG • Vector Databases • Emb
 
 ---
 
-# 📊 GitHub Analytics
-
-<p align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=YOURUSERNAME&show_icons=true&theme=tokyonight">
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOURUSERNAME&layout=compact&theme=tokyonight">
-
-</p>
-
----
 
 # 🔬 Research Interests
 
-- Intelligent Robotics Systems  
-- AI + Physical Systems Integration  
-- Retrieval-Augmented AI Systems  
-- Industrial AI Diagnostics  
+- Artificial Intelligence and Machine Learning  
+- Robotics and Autonomous Systems  
+- Large Language Models and AI Systems  
+- Human–AI Interaction  
+- AI for Physical Systems and Engineering Applications  
+- Intelligent Decision-Making Systems  
 
 ---
 
@@ -120,11 +111,11 @@ Machine Learning • Deep Learning • LLMs • RAG • Vector Databases • Emb
 
 <p align="center">
 
-<a href="YOUR_LINKEDIN">
+<a href="https://www.linkedin.com/in/vishnu-murukan-80b442323?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
 </a>
 
-<a href="https://github.com/YOURUSERNAME">
+<a href="https://github.com/vishnu-murukan">
 <img src="https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github"/>
 </a>
 

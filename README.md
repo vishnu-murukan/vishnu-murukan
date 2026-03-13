@@ -125,7 +125,11 @@ Machine Learning • Deep Learning • LLMs • RAG • Vector Databases • Emb
 
 <div align="center">
 
-<img src="https://profile-counter.glitch.me/YOURUSERNAME/count.svg">
+<a href="https://instagram.com/v._.ishnuu" target="_blank">
+  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+</a>
+
+</div>
 
 </div>
 
